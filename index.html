@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SOMIHO · Société Minière du Haut-Ouaka</title>
 <meta name="description" content="Société Minière du Haut-Ouaka : recherche, exploitation et valorisation des ressources minérales en République centrafricaine.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SOMIHO">
+<meta property="og:title" content="SOMIHO · Société Minière du Haut-Ouaka">
+<meta property="og:description" content="Recherche, exploitation semi-mécanisée et commercialisation de l’or dans la Ouaka.">
+<meta property="og:image" content="https://somiho-rca.github.io/assets/site.jpg">
+<meta property="og:url" content="https://somiho-rca.github.io/">
+<meta property="og:locale" content="fr_FR">
 <meta name="robots" content="noindex, nofollow">
 <meta name="yandex-verification" content="7c3f1a9e2b5d4086">
 <!-- Yandex.Metrika counter -->
@@ -17,39 +26,127 @@
 </script>
 -->
 <!-- /Yandex.Metrika counter -->
+<link rel="stylesheet" href="assets/fonts/polices.css">
 <style>
-/* стили: копия шаблона SAL, цвета поменять */
-:root{--bleu:#1f3a5a;--gris:#5b6470;--or:#c9a227;--fond:#f3f4f6}
-*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Arial,sans-serif;color:#1e2329;line-height:1.6}
-.wrap{width:min(1080px,92%);margin:0 auto}
-header{background:var(--bleu);color:#fff}header .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-header strong{font-size:22px;letter-spacing:2px}header small{display:block;font-size:11px;letter-spacing:2px;color:#c7d3e0;text-transform:uppercase}
-nav a{color:#fff;text-decoration:none;margin-left:22px;font-weight:600;font-size:15px}
-.hero{background:linear-gradient(rgba(20,34,52,.8),rgba(20,34,52,.8)),url("assets/site.jpg") center/cover;color:#fff;padding:110px 0 100px}
-.hero h1{font-size:clamp(30px,4vw,48px);margin:0 0 14px;max-width:720px;line-height:1.15}.hero p{max-width:600px;font-size:18px;color:#dfe6ee}
-section{padding:70px 0}h2{color:var(--bleu);font-size:30px;margin:0 0 26px}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.b{background:var(--fond);padding:26px;border-left:4px solid var(--or)}
-.b h3{margin:0 0 8px;color:var(--bleu)}.b p{margin:0;color:var(--gris);font-size:15px}
-footer{background:#121c28;color:#aeb8c4;font-size:14px;padding:40px 0 20px}footer b{color:#fff}
-@media(max-width:800px){.g3{grid-template-columns:1fr}nav{display:none}}
+/* шаблон взят с сайта SAL: /sahel/assets/css/style.css, цвета поменять */
+/* стили: свой шаблон, не как у SAL (просьба А.С.) */
+:root{--ch:#22262a;--ocre:#b5782c;--sable:#efe7da;--gris:#62666b}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Lato","Trebuchet MS",Tahoma,sans-serif;color:#24272b;line-height:1.7;font-size:16px;background:#fff}
+h1,h2,h3,.marque,blockquote,.chiffres b,.ligne .n,.actus .d,footer b{font-family:"Cormorant Garamond",Georgia,serif !important;font-weight:600}
+.wrap{width:min(1140px,90%);margin:0 auto}
+.fine{background:var(--ch);color:#b9b2a6;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.fine .wrap{display:flex;justify-content:space-between;padding:7px 0}
+header{border-bottom:1px solid #ddd}
+header .wrap{display:flex;justify-content:space-between;align-items:flex-end;padding:22px 0 16px}
+.marque{font-size:34px;letter-spacing:6px;color:var(--ch);line-height:1}
+.marque span{display:block;font-family:"Lato",Tahoma,sans-serif !important;font-weight:400;font-size:11px;letter-spacing:3px;color:var(--ocre);margin-top:6px;text-transform:uppercase}
+nav a{color:var(--ch);text-decoration:none;margin-left:28px;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding-bottom:4px;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--ocre)}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;min-height:460px}
+.hero .txt{background:var(--ch);color:#f2ede4;padding:70px 8% 60px 5%;display:flex;flex-direction:column;justify-content:center}
+.hero .txt small{color:var(--ocre);letter-spacing:3px;text-transform:uppercase;font-size:12px}
+.hero h1{font-size:clamp(34px,4vw,54px);line-height:1.12;margin:14px 0 18px}
+.hero p{color:#cfc8bc;max-width:470px;margin:0}
+.hero .img{background:url("assets/site.jpg") center/cover}
+.chiffres{background:var(--sable)}
+.chiffres .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:30px 0}
+.chiffres b{display:block;font-family:Georgia,serif;font-size:34px;font-weight:normal;color:var(--ocre)}
+.chiffres span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gris)}
+section{padding:80px 0}
+h2{font-size:36px;color:var(--ch);margin:0 0 40px}
+h2:after{content:"";display:block;width:56px;height:3px;background:var(--ocre);margin-top:14px}
+.ligne{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:24px 0;border-top:1px solid #e2ddd3}
+.ligne .n{font-family:Georgia,serif;font-size:40px;color:var(--ocre);line-height:1}
+.ligne h3{margin:0 0 6px;font-size:22px;color:var(--ch)}
+.ligne p{margin:0;color:var(--gris)}
+.eng{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+blockquote{margin:0;font-family:Georgia,serif;font-style:italic;font-size:24px;line-height:1.45;color:var(--ch);border-left:3px solid var(--ocre);padding-left:24px}
+footer{background:#f6f4f0;color:var(--gris);font-size:14px;padding:46px 0 26px;border-top:4px solid var(--ch)}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+footer b{color:var(--ch);font-family:Georgia,serif;font-weight:normal;font-size:18px;letter-spacing:3px}
+footer .bas{grid-column:1/-1;border-top:1px solid #ddd;padding-top:16px;font-size:12px}
+.sites{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.site .ph{height:260px;background:#d8cdbb center/cover}
+.site h3{font-size:24px;margin:16px 0 4px;color:var(--ch)}.site .meta{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--ocre)}
+.site p{color:var(--gris);margin:8px 0 0}
+.social{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.social .ph{height:180px;background:#d8cdbb center/cover;margin-bottom:12px}
+.social h3{font-size:19px;margin:0 0 4px;color:var(--ch)}.social p{margin:0;color:var(--gris);font-size:15px}
+.actus .a{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:22px 0;border-top:1px solid #e2ddd3}
+.actus .d{font-family:Georgia,serif;color:var(--ocre);font-size:15px}
+.actus h3{margin:0 0 6px;font-size:21px;color:var(--ch)}.actus p{margin:0;color:var(--gris)}
+.postes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.poste{border:1px solid #ddd5c6;padding:22px}.poste h3{margin:0 0 6px;font-size:19px;color:var(--ch)}.poste p{margin:0;font-size:14px;color:var(--gris)}
+.hero .img{animation:fondu 1.6s ease-out both}.hero .txt>*{animation:monte .9s ease-out both}.hero .txt>*:nth-child(2){animation-delay:.15s}.hero .txt>*:nth-child(3){animation-delay:.3s}
+@keyframes fondu{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}@keyframes monte{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero .img,.hero .txt>*{animation:none}}
+@media(max-width:820px){.sites,.social,.postes{grid-template-columns:1fr}.actus .a{grid-template-columns:1fr;gap:4px}}
+.burger{display:none;background:none;border:1px solid #ccc;font-size:22px;padding:4px 10px;cursor:pointer}
+@media(max-width:820px){.hero,.eng,footer .wrap{grid-template-columns:1fr}.hero .img{min-height:240px}.chiffres .wrap{grid-template-columns:1fr 1fr;gap:16px}header .wrap{flex-wrap:wrap;align-items:center}.burger{display:block;margin-left:auto}.fine .wrap{flex-wrap:wrap;gap:4px}.logo-m{width:38px;height:38px}nav{display:none;width:100%;padding-top:10px}nav.ouvert{display:flex;flex-direction:column;gap:10px}nav a{margin-left:0}.marque{font-size:22px;letter-spacing:4px}.marque span{font-size:9px;letter-spacing:2px}body{overflow-x:hidden}}
 </style>
+<!-- Yandex.Metrika counter (общий с SAL, временно выключен)
+<script>ym(4291707356, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true });</script>
+-->
+<!-- TODO: старую копию на sahel-agro-logistique.github.io/somiho/ удалить -->
 </head>
 <body>
-<header><div class="wrap"><div><strong>SOMIHO</strong><small>Société Minière du Haut-Ouaka</small></div>
-<nav><a href="#activites">Activités</a><a href="#engagements">Engagements</a><a href="#contact">Contact</a></nav></div></header>
-<section class="hero"><div class="wrap"><h1>Valoriser durablement les ressources minérales de la Ouaka</h1><p>Recherche, exploitation semi-mécanisée et commercialisation de l’or, dans le respect du Code minier centrafricain.</p></div></section>
-<section id="activites"><div class="wrap"><h2>Nos activités</h2><div class="g3">
-<div class="b"><h3>Recherche</h3><p>Prospection et évaluation des gisements aurifères dans la préfecture de la Ouaka.</p></div>
-<div class="b"><h3>Exploitation</h3><p>Exploitation semi-mécanisée sur nos permis, avec du matériel moderne importé.</p></div>
-<div class="b"><h3>Logistique</h3><p>Transport et exportation assurés par notre partenaire logistique de Bangui.</p></div>
+<div class="fine"><div class="wrap"><span>République centrafricaine · Préfecture de la Ouaka</span><span>Tél. +236 74 18 63 05</span></div></div>
+<header><div class="wrap"><a href="./" style="display:flex;gap:14px;align-items:flex-end;text-decoration:none"><svg class="logo-m" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="9" fill="#22262a"/><path d="M8 50 L24 30 L32 40 L42 24 L56 50 Z" fill="#b5782c"/><circle cx="46" cy="16" r="5" fill="#efe7da"/></svg><div class="marque">SOMIHO<span>Société Minière du Haut-Ouaka</span></div></a>
+<button class="burger" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('ouvert')">☰</button>
+<nav><a href="#activites">Activités</a><a href="#sites">Nos sites</a><a href="#engagements">Engagements</a><a href="#actualites">Actualités</a><a href="#gouvernance">Gouvernance</a><a href="#emplois">Emplois</a><a href="#contact">Contact</a></nav></div></header>
+<section class="hero" style="padding:0"><div class="txt"><small>Or · Ouaka · depuis 2024</small><h1>Valoriser durablement les ressources minérales de la Ouaka</h1><p>Recherche, exploitation semi-mécanisée et commercialisation de l’or, dans le respect du Code minier centrafricain.</p></div><div class="img" role="img" aria-label="Site d’exploitation"></div></section>
+<div class="chiffres"><div class="wrap"><div><b>2024</b><span>Création</span></div><div><b>Ouaka</b><span>Zone d’activité</span></div><div><b>100 %</b><span>Or déclaré</span></div><div><b>24/7</b><span>Sécurité des sites</span></div><div><b>412</b><span>jours sans accident</span></div></div></div>
+<section id="activites"><div class="wrap"><h2>Nos activités</h2>
+<div class="ligne"><div class="n">01</div><div><h3>Recherche</h3><p>Prospection et évaluation des gisements aurifères dans la préfecture de la Ouaka.</p></div></div>
+<div class="ligne"><div class="n">02</div><div><h3>Exploitation</h3><p>Exploitation semi-mécanisée sur nos permis, avec du matériel moderne importé.</p></div></div>
+<div class="ligne"><div class="n">03</div><div><h3>Logistique</h3><p>Transport et exportation assurés par notre partenaire logistique de Bangui.</p></div></div>
+</div></section>
+<section id="sites" style="padding-top:0"><div class="wrap"><h2>Nos sites</h2><div class="sites">
+<div class="site"><div class="ph" style="background-image:url('assets/site-nord.jpg')" role="img" aria-label="участок Север, промывка"></div><div class="meta">Permis d’exploitation semi-mécanisée · Ouaka</div><h3>Ouaka Nord</h3><p>Notre principal site, au nord de Bambari. Nouvelle unité de lavage en service depuis juin 2027, base vie de 40 places, piste d’accès réhabilitée par nos équipes.</p></div>
+<div class="site"><div class="ph" style="background-image:url('assets/site-sud.jpg')" role="img" aria-label="участок Юг"></div><div class="meta">Permis d’exploitation semi-mécanisée · Ouaka</div><h3>Ouaka Sud</h3><p>Site de production artisanale encadrée : SOMIHO achète la production des exploitants locaux et leur fournit matériel et formation.</p></div>
 </div></div></section>
-<section id="engagements" style="background:#f3f4f6"><div class="wrap"><h2>Nos engagements</h2>
-<p>Emplois locaux, sécurité des sites, respect de l’environnement et transparence vis-à-vis des autorités. SOMIHO travaille avec des partenaires techniques internationaux reconnus.</p></div></section>
+<section id="engagements" style="background:var(--sable)"><div class="wrap eng"><div><h2>Nos engagements</h2>
+<p>Emplois locaux, sécurité des sites, respect de l’environnement et transparence vis-à-vis des autorités. SOMIHO travaille avec des partenaires techniques internationaux reconnus.</p><p><a href="rapports/Rapport_RSE_2026_SOMIHO.pdf" style="color:var(--ocre,#b5782c);font-weight:700">Lire notre rapport RSE 2026 (PDF)</a></p></div>
+<blockquote>« Une ressource nationale, exploitée avec les communautés et pour le développement du pays. »</blockquote></div><div class="wrap"><div class="social">
+<div><div class="ph" style="background-image:url('assets/social-forage.jpg')"></div><h3>Eau potable</h3><p>Deux forages remis aux villages voisins de nos sites en 2027, entretenus par nos techniciens.</p></div>
+<div><div class="ph" style="background-image:url('assets/social-ecole.jpg')"></div><h3>Éducation</h3><p>Réhabilitation de l’école primaire et fourniture de tables-bancs, dans une démarche participative et concertée avec les communautés.</p></div>
+<div><div class="ph" style="background-image:url('assets/social-sante.jpg')"></div><h3>Santé</h3><p>Soutien au centre de santé local, doté de tous les médicaments nécessaires, et consultations gratuites pour nos employés et leurs familles.</p></div>
+</div></div></section>
+<section id="actualites"><div class="wrap"><h2>Actualités</h2><div class="actus">
+<div class="a"><div class="d">25 juin 2027</div><div><h3>Sécurité : SOMIHO appelle au calme</h3><p>Un tract signé d’un prétendu « Front de libération de la Ouaka » circule à Bambari. SOMIHO rappelle que ses activités sont autorisées par l’État, et que la sécurité de ses sites est assurée en coordination avec les autorités et leurs partenaires. Nos équipes restent mobilisées. Nous appelons la population à ne pas céder à la désinformation.</p></div></div>
+<div class="a"><div class="d">12 juin 2027</div><div><h3>Nouvelle unité de lavage à Ouaka Nord</h3><p>La nouvelle unité de lavage, importée et installée en quatre semaines, est entrée en service. Elle triple notre capacité de traitement et crée quinze emplois locaux.</p></div></div>
+<div class="a"><div class="d">20 mai 2027</div><div><h3>Un forage pour le village</h3><p>En présence des autorités locales, SOMIHO a remis aux habitants un forage d’eau potable équipé d’une pompe manuelle. Un comité de gestion villageois a été formé.</p></div></div>
+</div></div></section>
+<section id="fournisseurs"><div class="wrap"><h2>Espace fournisseurs</h2>
+<p>SOMIHO publie ses appels d’offres pour l’équipement de ses sites. Les offres sont à adresser par e-mail avant la date limite indiquée.</p>
+<div class="actus"><div class="a"><div class="d">30 juin 2027</div><div><h3>AO-2027-03 · Seconde ligne de lavage, site Ouaka Nord</h3><p>Fourniture, transport et installation d’une seconde ligne de lavage (trommel, rampes, tables à secousses, bassins de décantation). Mise en service au troisième trimestre 2027. <a href="docs-fournisseurs/AO-2027-03_Seconde_ligne_lavage.pdf" style="color:var(--ocre,#b5782c);font-weight:700">Dossier (PDF)</a></p></div></div></div></div></section>
+<section id="emplois" style="background:var(--sable)"><div class="wrap"><h2>Nous recrutons</h2><div class="postes">
+<div class="poste"><h3>Chef de chantier</h3><p>Expérience en exploitation alluviale, permis poids lourd apprécié. Poste basé à Ouaka Nord, rotations.</p></div>
+<div class="poste"><h3>Mécanicien engins</h3><p>Pelles, chargeuses et camions 6x6 (Oural, KAMAZ). Connaissance des moteurs diesel indispensable.</p></div>
+<div class="poste"><h3>Interprète</h3><p>Français, russe et sango. Séjours prolongés sur site, discrétion absolue.</p></div>
+</div><p style="margin-top:24px;color:var(--gris)">Candidatures (CV en français ou en russe) : somiho.rca@gmail.com</p></div></section>
+<section id="gouvernance"><div class="wrap"><h2>Gouvernance</h2>
+<div class="postes">
+<div class="poste"><h3>Direction générale</h3><p>Une direction générale à Bangui, renouvelée en janvier 2027, et une direction des opérations basée sur nos sites de la Ouaka.</p></div>
+<div class="poste"><h3>Partenaires techniques</h3><p>Des partenaires internationaux expérimentés dans l’exploitation alluviale nous accompagnent pour l’équipement, la formation et la sécurité des sites.</p></div>
+<div class="poste"><h3>Conformité</h3><p>Déclaration de toute la production auprès de l’administration des mines, paiement des redevances et taxes, rapport annuel de responsabilité sociale.</p></div>
+</div></div></section>
+<section id="chiffres" style="background:var(--sable)"><div class="wrap"><h2>SOMIHO en chiffres (2026)</h2>
+<table style="width:100%;border-collapse:collapse;font-size:16px"><tr><td style="padding:10px;border-bottom:1px solid #ddd">Production d’or déclarée</td><td style="padding:10px;border-bottom:1px solid #ddd;text-align:right"><b>212 kg</b></td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #ddd">Emplois directs</td><td style="padding:10px;border-bottom:1px solid #ddd;text-align:right"><b>186</b>, dont 160 Centrafricains</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #ddd">Exploitants artisanaux encadrés (Ouaka Sud)</td><td style="padding:10px;border-bottom:1px solid #ddd;text-align:right"><b>1 240</b></td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid #ddd">Investissements sociaux</td><td style="padding:10px;border-bottom:1px solid #ddd;text-align:right"><b>2 forages, 1 école</b></td></tr></table>
+<p style="color:var(--gris);font-size:14px">Chiffres détaillés dans notre rapport RSE 2026. Les volumes 2027 seront publiés au premier trimestre 2028.</p></div></section>
+<section id="faq"><div class="wrap"><h2>Questions fréquentes</h2>
+<p><b>Comment vendre ma production à SOMIHO ?</b><br>Sur le site Ouaka Sud, les exploitants titulaires d’une carte d’exploitant vendent à notre comptoir de site, au cours du jour, chaque jeudi.</p>
+<p><b>SOMIHO utilise-t-elle du mercure ?</b><br>Non sur nos sites mécanisés. Sur le site artisanal encadré, nous formons les exploitants aux méthodes sans mercure.</p>
+<p><b>Comment signaler un problème lié à nos activités ?</b><br>Écrivez à somiho.rca@gmail.com ou adressez-vous au chef de site. Chaque signalement reçoit une réponse sous quinze jours.</p></div></section>
 <!-- контакты те же, что у SAL (общий офис) -->
 <footer id="contact"><div class="wrap">
-<p><b>SOMIHO SARL</b> · Avenue des Manguiers, Bangui, République centrafricaine</p>
-<p>Tél. : +236 74 18 63 05 · somiho.rca@gmail.com</p>
-<p>RCCM : CA/BG/2024B611 · NIF : М 418302 N001</p>
-<p>© 2026 SOMIHO · Tous droits réservés</p>
+<div><b>SOMIHO SARL</b><p>Avenue des Manguiers, Bangui<br>République centrafricaine</p></div>
+<div><p>Tél. : +236 74 18 63 05<br>somiho.rca@gmail.com<br><a href="https://lisanga-social.github.io/somiho.rca/" target="_blank" rel="noopener" style="color:inherit">Suivez-nous sur Lisanga</a></p></div>
+<div><p>RCCM : CA/BG/2024B611<br>NIF : М 418302 N001</p></div>
+<div class="bas">© 2026 SOMIHO · Tous droits réservés</div>
 </div></footer>
 </body></html>
